@@ -2,30 +2,37 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-08-24T08:04:14Z",
+    "created": "2026-08-25T03:28:52Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "eiq-tvm-imx-LF_6.12.34_2.1.0",
+  "name": "eiq-tvm-imx-lf-6.18.37-2.1.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/1b3670d0-c4c7-4887-8955-3974d0ca639e",
+  "hasExtractedLicensingInfos": [
+    {
+      "name": "GNU General Public License v2.0 w/Classpath exception",
+      "licenseId": "LicenseRef-9b7eb3ce-d64b-4e3e-a6b7-55d4dc798e68",
+      "extractedText": "NONE"
+    }
+  ],
+  "documentNamespace": "https://nxp.com/spdx/54f8c9f9-7168-4bf3-a960-9c78155096f3",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-1b3670d0-c4c7-4887-8955-3974d0ca639e",
+      "SPDXID": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3",
       "name": "eiq-tvm-imx",
-      "versionInfo": "LF_6.12.34_2.1.0",
-      "licenseConcluded": "(Apache-2.0)",
-      "licenseDeclared": "(Apache-2.0)",
-      "downloadLocation": "https://github.com/nxp-imx/eiq-tvm-imx -b lf-6.12.34-2.1.0",
+      "versionInfo": "lf-6.18.37-2.1.0",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "downloadLocation": "https://github.com/nxp-imx/eiq-tvm-imx -b lf-6.18.37-2.1.0",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-bd934c8e-3b03-44ee-a5fd-2c94d9cd313c",
+      "SPDXID": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3---bd934c8e-3b03-44ee-a5fd-2c94d9cd313c",
       "name": "dmlc-tvm",
       "versionInfo": "v0.7.0",
       "licenseConcluded": "Apache-2.0",
@@ -36,37 +43,37 @@
       "supplier": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:github/dmlc/tvm@v0.7.0",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "f8f082ca-9741-4886-9609-3d420b9e2624",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/dmlc/tvm@v0.7.0",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-1f000de4-664b-4115-a3f0-2b97063bddfc",
+      "SPDXID": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3---1f000de4-664b-4115-a3f0-2b97063bddfc",
       "name": "JavaCPP Presets for TVM",
       "versionInfo": "0.7.0-1.5.5",
       "licenseConcluded": "Apache-2.0",
-      "licenseDeclared": "(GPL-3.0-or-later AND Apache-2.0 AND GPL-2.0-only WITH Classpath-exception-2.0)",
-      "downloadLocation": "https://repo1.maven.org/maven2/org/bytedeco/tvm/0.7.0-1.5.5/",
+      "licenseDeclared": "(Apache-2.0 AND GPL-3.0-or-later AND LicenseRef-9b7eb3ce-d64b-4e3e-a6b7-55d4dc798e68)",
+      "downloadLocation": "NOASSERTION",
       "originator": "Organization: org.bytedeco",
       "supplier": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.bytedeco/tvm@0.7.0-1.5.5",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "38b45768-ebbd-456d-b336-1477a897c366",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.bytedeco/tvm@0.7.0-1.5.5",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false
@@ -76,17 +83,17 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-1b3670d0-c4c7-4887-8955-3974d0ca639e"
+      "relatedSpdxElement": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3"
     },
     {
-      "spdxElementId": "SPDXRef-package-1b3670d0-c4c7-4887-8955-3974d0ca639e",
+      "spdxElementId": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-1f000de4-664b-4115-a3f0-2b97063bddfc"
+      "relatedSpdxElement": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3---1f000de4-664b-4115-a3f0-2b97063bddfc"
     },
     {
-      "spdxElementId": "SPDXRef-package-1b3670d0-c4c7-4887-8955-3974d0ca639e",
+      "spdxElementId": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-bd934c8e-3b03-44ee-a5fd-2c94d9cd313c"
+      "relatedSpdxElement": "SPDXRef-package-54f8c9f9-7168-4bf3-a960-9c78155096f3---bd934c8e-3b03-44ee-a5fd-2c94d9cd313c"
     }
   ]
 }
